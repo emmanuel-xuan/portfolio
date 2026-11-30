@@ -76,6 +76,75 @@ function addTextItem(parent, artwork)
 }
 
 
+function addCompareItem(parent, artwork)
+{
+    const divHover = document.createElement("div");
+    const pDescription = document.createElement("p");
+
+    divHover.className = "container-hover";
+    pDescription.className = "artwork-description";
+    pDescription.innerText = artwork.description;
+
+
+
+    const divCompare = document.createElement("div");
+    const divOverlay = document.createElement("div");
+    const imgBefore = document.createElement("img");
+    const imgAfter = document.createElement("img");
+
+    const inputCursor = document.createElement("input");
+    const divLine = document.createElement("div");
+    const divBtn = document.createElement("div");
+
+    divCompare.className = "compare";
+    divOverlay.className = "compare-overlay";
+    imgBefore.className = "compare-before";
+    imgAfter.className = "compare-after";
+
+    imgBefore.src = artwork.before;
+    imgAfter.src = artwork.after;
+
+    inputCursor.type = "range";
+    inputCursor.min = "0";
+    inputCursor.max = "100";
+    inputCursor.value = "50";
+    inputCursor.className = "compare-slider";
+
+
+    divLine.className = "compare-line";
+    divBtn.className = "compare-button";
+
+
+    divOverlay.appendChild(imgBefore);
+
+    divCompare.appendChild(imgAfter);
+    divCompare.appendChild(divOverlay);
+    divCompare.appendChild(inputCursor);
+    divCompare.appendChild(divLine);
+    divCompare.appendChild(divBtn);
+
+    parent.appendChild(divCompare);
+
+
+    inputCursor.addEventListener("input", () => {
+
+        const value = inputCursor.value + "%";
+
+        divOverlay.style.width = value;
+        divLine.style.left = value;
+        divBtn.style.left = value;
+    });
+
+
+
+    if (artwork.description)
+    {
+        divHover.appendChild(pDescription);
+        parent.appendChild(divHover);
+    }
+}
+
+
 
 
 
@@ -144,6 +213,11 @@ async function initProject()
             if (artwork.type === "text")
             {
                 addTextItem(divContainer, artwork);
+            }
+            else
+            if (artwork.type === "compare")
+            {
+                addCompareItem(divContainer, artwork);
             }
 
 

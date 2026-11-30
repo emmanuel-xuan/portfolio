@@ -1,0 +1,414 @@
+[
+    {
+        "name": "Runway",
+        "id": 1,
+        "familly": "Dot Cases",
+        "algo": "R U2 R2 F R F' U2 R' F R F'",
+        "state" : "not learned"
+    },
+    {
+        "name": "Zamboni",
+        "id": 2,
+        "familly": "Dot Cases",
+        "algo": "F (R U R' U') F' f (R U R' U') f'",
+        "state" : "learned"
+    },
+    {
+        "name": "Anti-mouse",
+        "id": 3,
+        "familly": "Dot Cases",
+        "algo": "F (U R U' R') F' U F (R U R' U') F'",
+        "state" : "learned"
+    },
+    {
+        "name": "Mouse",
+        "id": 4,
+        "familly": "Dot Cases",
+        "algo": "F (U R U' R') F' U' F (R U R' U') F'",
+        "state" : "learned"
+    },
+    {
+        "name": "Lefty Square",
+        "id": 5,
+        "familly": "Square Shapes",
+        "algo": "r' U2 R U R' U r",
+        "state" : "learned"
+    },
+    {
+        "name": "Righty Square",
+        "id": 6,
+        "familly": "Square Shapes",
+        "algo": "r U2 R' U' R U' r'",
+        "state" : "learned"
+    },
+    {
+        "name": "Lightning",
+        "id": 7,
+        "familly": "Lightning Shapes",
+        "algo": "r U R' U R U2 r'",
+        "state" : "learning",
+        "tips" : "Wide Sune"
+    },
+    {
+        "name": "Reverse Lightning",
+        "id": 8,
+        "familly": "Lightning Shapes",
+        "algo": "r' (U' R U' R') U2 r",
+        "state" : "learning",
+        "tips" : "Mirror Wide Sune"
+    },
+    {
+        "name": "Kite",
+        "id": 9,
+        "familly": "Fish Shapes",
+        "algo": "(R U R' U') R' F (R2 U R' U') F'",
+        "state" : "learned",
+        "tips" : "Starts as a T-perm"
+    },
+    {
+        "name": "Anti-kite",
+        "id": 10,
+        "familly": "Fish Shapes",
+        "algo": "(R U R' U) (R' F R F') (R U2 R')",
+        "state" : "learned",
+        "tips" : "(Su)(sledge)(ne)"
+    },
+    {
+        "name": "Downstairs",
+        "id": 11,
+        "familly": "Lightning Shapes",
+        "algo": "r' (R2 U R' U R U2 R') U M'",
+        "state" : "learning",
+        "tips" : "M (Sune) U M'"
+    },
+    {
+        "name": "Upstairs",
+        "id": 12,
+        "familly": "Lightning Shapes",
+        "algo": "M' (R' U' R U' R' U2 R) U' M",
+        "state" : "learning",
+        "tips" : "M' (Sune-mirror) U' M"
+    },
+    {
+        "name": "Gun",
+        "id": 13,
+        "familly": "Knight Move Shapes",
+        "algo": "F U R U' R2 F' R U R U' R'",
+        "state" : "not learned"
+    },
+    {
+        "name": "Anti-gun",
+        "id": 14,
+        "familly": "Knight Move Shapes",
+        "algo": "R' F R U R' F' R F U' F'",
+        "state" : "not learned"
+    },
+    {
+        "name": "Squeegee",
+        "id": 15,
+        "familly": "Knight Move Shapes",
+        "algo": "r' U' r R' U' R U r' U r",
+        "state" : "not learned"
+    },
+    {
+        "name": "Anti-squeegee",
+        "id": 16,
+        "familly": "Knight Move Shapes",
+        "algo": "r U r' R U R' U' r U' r'",
+        "state" : "not learned"
+    },
+    {
+        "name": "Slash",
+        "id": 17,
+        "familly": "Dot Cases",
+        "algo": "F (U R U' R) F' U (R U R' U') (R' F R F')",
+        "state" : "learned"
+    },
+    {
+        "name": "Crown",
+        "id": 18,
+        "familly": "Dot Cases",
+        "algo": "R U2 R2 F R F' U2 M' U R U' r'",
+        "state" : "not learned"
+    },
+    {
+        "name": "Bunny",
+        "id": 19,
+        "familly": "Dot Cases",
+        "algo": "M U (R U R' U') M' (R' F R F')",
+        "state" : "learned"
+    },
+    {
+        "name": "Checkers",
+        "id": 20,
+        "familly": "Dot Cases",
+        "algo": "(r U R' U') M2 (U R U' R') U' M'",
+        "state" : "learned"
+    },
+    {
+        "name": "Cross",
+        "id": 21,
+        "familly": "OCLL",
+        "algo": "R U R' U R U' R' U R U2 R'",
+        "state" : "learned"
+    },
+    {
+        "name": "Bruno",
+        "id": 22,
+        "familly": "OCLL",
+        "algo": "R U2 R2' U' R2 U' R2' U2' R",
+        "state" : "learned"
+    },
+    {
+        "name": "Headlights",
+        "id": 23,
+        "familly": "OCLL",
+        "algo": "R2 D (R' U2 R) D' (R' U2 R')",
+        "state" : "learned"
+    },
+    {
+        "name": "Chameleon",
+        "id": 24,
+        "familly": "OCLL",
+        "algo": "(r U R' U') (r' F R F')",
+        "state" : "learned"
+    },
+    {
+        "name": "Bowtie",
+        "id": 25,
+        "familly": "OCLL",
+        "algo": "F' (r U R' U') r' F R",
+        "state" : "learned"
+    },
+    {
+        "name": "Anti Sune",
+        "id": 26,
+        "familly": "OCLL",
+        "algo": "R U2 R' U' R U' R'",
+        "state" : "learned"
+    },
+    {
+        "name": "Sune",
+        "id": 27,
+        "familly": "OCLL",
+        "algo": "R U R' U R U2 R'",
+        "state" : "learned"
+    },
+    {
+        "name": "Arrow",
+        "id": 28,
+        "familly": "All Corner Oriented",
+        "algo": "(r U R' U') M (U R U' R')",
+        "state" : "learned"
+    },
+    {
+        "name": "Spotted Chameleon",
+        "id": 29,
+        "familly": "Awkward Shapes",
+        "algo": "R U R' U' R U' R' F' U' F R U R'",
+        "state" : "not learned"
+    },
+    {
+        "name": "Anti-spotted Chameleon",
+        "id": 30,
+        "familly": "Awkward Shapes",
+        "algo": "F U R U2 R' U' R U2 R' U' F'",
+        "state" : "not learned"
+    },
+    {
+        "name": "Couch",
+        "id": 31,
+        "familly": "P Shapes",
+        "algo": "R' U' F U R U' R' F' R",
+        "state" : "learned"
+    },
+    {
+        "name": "Anti-couch",
+        "id": 32,
+        "familly": "P Shapes",
+        "algo": "S R U R' U' R' F R f'",
+        "state" : "learned"
+    },
+    {
+        "name": "Key",
+        "id": 33,
+        "familly": "T Shapes",
+        "algo": "(R U R' U') (R' F R F')",
+        "state" : "learned"
+    },
+    {
+        "name": "City",
+        "id": 34,
+        "familly": "C Shapes",
+        "algo": "R U R2 U' R' F R U R U' F'",
+        "state" : "not learned"
+    },
+    {
+        "name": "Fish Salad",
+        "id": 35,
+        "familly": "Fish Shapes",
+        "algo": "R U2 R2 F R F' R U2 R'",
+        "state" : "not learned"
+    },
+    {
+        "name": "Wario",
+        "id": 36,
+        "familly": "W Shapes",
+        "algo": "L' U' L U' L' U L U L F' L' F",
+        "state" : "not learned"
+    },
+    {
+        "name": "Mounted Fish",
+        "id": 37,
+        "familly": "Fish Shapes",
+        "algo": "F (R U' R' U') (R U R') F'",
+        "state" : "learned"
+    },
+    {
+        "name": "Mario",
+        "id": 38,
+        "familly": "W Shapes",
+        "algo": "R U R' U R U' R' U' R' F R F'",
+        "state" : "not learned"
+    },
+    {
+        "name": "Lefty Big Lightning",
+        "id": 39,
+        "familly": "Lightning Shapes",
+        "algo": "L F' (L' U' L U) F U' L'",
+        "state" : "learned"
+    },
+    {
+        "name": "Big Lightning",
+        "id": 40,
+        "familly": "Lightning Shapes",
+        "algo": "R' F (R U R' U') F' U R",
+        "state" : "learned"
+    },
+    {
+        "name": "Poodle",
+        "id": 41,
+        "familly": "Awkward Shapes",
+        "algo": "R U R' U R U2 R' F R U R' U' F'",
+        "state" : "learning",
+        "tips" : "Sune + T-case"
+    },
+    {
+        "name": "Anti-Poodle",
+        "id": 42,
+        "familly": "Awkward Shapes",
+        "algo": "(R' F R F') (R' F R F') (R U R' U) (R U R' U)",
+        "state" : "learning",
+        "tips" : "(double Sledge) + (double Sexy)"
+    },
+    {
+        "name": "Anti-P",
+        "id": 43,
+        "familly": "P Shapes",
+        "algo": "F' (U' L' U L) F",
+        "state" : "learned"
+    },
+    {
+        "name": "P",
+        "id": 44,
+        "familly": "P Shapes",
+        "algo": "F (U R U' R) F'",
+        "state" : "learned"
+    },
+    {
+        "name": "T",
+        "id": 45,
+        "familly": "T Shapes",
+        "algo": "F (R U R' U') F'",
+        "state" : "learned"
+    },
+    {
+        "name": "Seein' Headlights",
+        "id": 46,
+        "familly": "C Shapes",
+        "algo": "R' U' (R' F R F') U R",
+        "state" : "learned"
+    },
+    {
+        "name": "Anti-breakneck",
+        "id": 47,
+        "familly": "L Shapes",
+        "algo": "R' U' (R' F R F') (R' F R F') U R",
+        "state" : "learned",
+        "tips" : "R' U' (double sledge) U R"
+    },
+    {
+        "name": "Breakneck",
+        "id": 48,
+        "familly": "L Shapes",
+        "algo": "F (R U R' U') (R U R' U') F'",
+        "state" : "learned",
+        "tips" : "F (double Sexy) F'"
+    },
+    {
+        "name": "Right Back Squeezy",
+        "id": 49,
+        "familly": "L Shapes",
+        "algo": "r U' r2 U r2 U r2 U' r",
+        "state" : "not learned"
+    },
+    {
+        "name": "Right Front Squeezy",
+        "id": 50,
+        "familly": "L Shapes",
+        "algo": "r' U r2 U' r2 U' r2 U r'",
+        "state" : "not learned"
+    },
+    {
+        "name": "Bottlecap",
+        "id": 51,
+        "familly": "Line Shapes",
+        "algo": "F (U R U' R') (U R U' R') F'",
+        "state" : "learned"
+    },
+    {
+        "name": "Rice Cooker",
+        "id": 52,
+        "familly": "Line Shapes",
+        "algo": "F (R U R' U') F' U2 (R U R' U R U2 R')",
+        "state" : "learned",
+        "tips" : "Orient Line + Sune"
+    },
+    {
+        "name": "Frying Pan",
+        "id": 53,
+        "familly": "L Shapes",
+        "algo": "(r' U' R U') (R' U R U') R' U2 r",
+        "state" : "learning",
+        "tips" : "Fat double Anti-Sune"
+    },
+    {
+        "name": "Anti-frying Pan",
+        "id": 54,
+        "familly": "L Shapes",
+        "algo": "r U R' U R U' R' U R U2 r'",
+        "state" : "learning",
+        "tips" : "Fat double Sune / Fat H case"
+    },
+    {
+        "name": "Highway",
+        "id": 55,
+        "familly": "Line Shapes",
+        "algo": "R' F R U R U' R2 F' R2 U' R' U R U R'",
+        "state" : "not learned"
+    },
+    {
+        "name": "Streetlights",
+        "id": 56,
+        "familly": "Line Shapes",
+        "algo": "r U r' U R U' R' U R U' R' r U' r'",
+        "state" : "not learned"
+    },
+    {
+        "name": "H",
+        "id": 57,
+        "familly": "All Corner Oriented",
+        "algo": "(R U R' U') M' (U R U' r')",
+        "state" : "learned"
+    }
+]

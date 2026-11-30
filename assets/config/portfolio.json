@@ -44,7 +44,7 @@
     },
     {
         "id" : "OljAkE",
-        "title" : "Custom Camera Lens for Karma",
+        "title" : "Swirly Bokeh Karma & Nuke",
         "description" : "Developpement d'un shader caméra pour faire l'effet: Swirly Bokeh",
         "vignette" : "assets/images/gallery/DEV_karmaLens/vignette.png",
         "departement" : ["dev"],

@@ -1,5 +1,40 @@
 [
     {
+        "id" : "OljAkE",
+        "description" : "Développement d'un lensShader Camera pour Karma (cpu) pour reproduire l'effet de \"Swirly Bokeh\". Initialement codé en 2D en Defocus simple sur Nuke en Blinkscript, j'ai voulu reproduire cette effet en rendu 3D.\n\nPar la suite j'ai recodé en OpenCL un Zdefocus en COP 2.0 dans Houdini et par la suite refait un node dans Nuke en Blinkscript en prenant en compte la pass de Z.",
+        "artworks" : [
+            {
+                "type" : "image",
+                "path" : "assets/images/gallery/DEV_karmaLens/lensshader_scope.png",
+                "description" : "Scene from Animal Logic ALab"
+            },
+            {
+                "type" : "compare",
+                "before" : "assets/images/gallery/DEV_karmaLens/legoBatman_render_v002.nolens.0001.png",
+                "after" : "assets/images/gallery/DEV_karmaLens/legoBatman_render_v002.lens.0001.png",
+                "description" : ""
+            },
+            {
+                "type" : "compare",
+                "before" : "assets/images/gallery/DEV_karmaLens/particles_render.nolens.0001.png",
+                "after" : "assets/images/gallery/DEV_karmaLens/particles_render.lens.0001.png",
+                "description" : ""
+            },
+            {
+                "type" : "compare",
+                "before" : "assets/images/gallery/DEV_karmaLens/spiderweeb_render_v001.beauty_classic_cpu.0001.png",
+                "after" : "assets/images/gallery/DEV_karmaLens/spiderweeb_render_v001.beauty_swirly.0001.png",
+                "description" : ""
+            },
+            {
+                "type" : "compare",
+                "before" : "assets/images/gallery/DEV_karmaLens/xpu_disk.0006.png",
+                "after" : "assets/images/gallery/DEV_karmaLens/cpu_catEyes.0006.png",
+                "description" : ""
+            }
+        ]
+    },
+    {
         "id" : "cisCmu",
         "description" : "Court-Métrage co-réalisé en groupe lors de ma dernière année d'étude à l'ESMA.",
         "artworks" : [
